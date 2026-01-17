@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Ultimate Demo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-indigo-600 dark:bg-indigo-800 text-white px-6 py-4 shadow-lg sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <a href="#" class="text-2xl font-bold">TailwindUI</a>
+    <ul class="hidden md:flex space-x-6 items-center">
+      <li><a href="#hero" class="hover:text-yellow-300">Home</a></li>
+      <li><a href="#features" class="hover:text-yellow-300">Features</a></li>
+      <li><a href="#pricing" class="hover:text-yellow-300">Pricing</a></li>
+      <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
+    </ul>
+    <!-- Mobile Menu Button -->
+    <div class="md:hidden">
+      <button id="mobile-menu-btn" class="focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <ul id="mobile-menu" class="hidden flex-col mt-4 space-y-2 md:hidden">
+    <li><a href="#hero" class="block px-4 py-2 hover:bg-indigo-500 rounded">Home</a></li>
+    <li><a href="#features" class="block px-4 py-2 hover:bg-indigo-500 rounded">Features</a></li>
+    <li><a href="#pricing" class="block px-4 py-2 hover:bg-indigo-500 rounded">Pricing</a></li>
+    <li><a href="#contact" class="block px-4 py-2 hover:bg-indigo-500 rounded">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="hero" class="text-center py-24 px-6 bg-gradient-to-r from-indigo-500 to-purple-600 dark:from-indigo-700 dark:to-purple-800">
+  <h1 class="text-5xl md:text-6xl font-bold text-white">Tailwind Ultimate Demo</h1>
+  <p class="mt-4 text-lg text-indigo-100">All Tailwind features in one page: layout, flex, grid, spacing, typography, effects.</p>
+  <div class="mt-8 flex justify-center gap-4">
+    <button class="px-6 py-3 bg-yellow-400 text-gray-900 font-semibold rounded-lg shadow-lg hover:bg-yellow-300 transition">Get Started</button>
+    <button class="px-6 py-3 bg-white text-indigo-700 font-semibold rounded-lg shadow-lg hover:bg-gray-200 transition">Learn More</button>
+  </div>
+  <div class="mt-10">
+    <img class="mx-auto rounded-xl shadow-2xl w-full max-w-lg" src="https://picsum.photos/600/400" alt="Dashboard Preview">
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" class="py-24 bg-gray-50 dark:bg-gray-800">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="bg-white dark:bg-gray-700 rounded-3xl p-6 shadow-lg text-center transform hover:-translate-y-2 transition">
+      <h3 class="font-bold text-xl text-indigo-600 dark:text-indigo-400">Flexbox Utilities</h3>
+      <p class="mt-2 text-gray-600 dark:text-gray-200">Tailwind flex, justify, align utilities</p>
+    </div>
+    <div class="bg-white dark:bg-gray-700 rounded-3xl p-6 shadow-lg text-center transform hover:-translate-y-2 transition">
+      <h3 class="font-bold text-xl text-indigo-600 dark:text-indigo-400">Grid Utilities</h3>
+      <p class="mt-2 text-gray-600 dark:text-gray-200">Responsive grids with gap and columns</p>
+    </div>
+    <div class="bg-white dark:bg-gray-700 rounded-3xl p-6 shadow-lg text-center transform hover:-translate-y-2 transition">
+      <h3 class="font-bold text-xl text-indigo-600 dark:text-indigo-400">Spacing & Sizing</h3>
+      <p class="mt-2 text-gray-600 dark:text-gray-200">Padding, margin, width, height utilities</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CARDS ================= -->
+<section id="cards" class="py-24 bg-gray-100 dark:bg-gray-900">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="bg-white dark:bg-gray-700 rounded-2xl shadow-lg p-6 transform hover:scale-105 transition">
+      <img class="rounded-xl mb-4" src="https://picsum.photos/400/300?1" alt="Card Image">
+      <h3 class="font-bold text-lg text-indigo-600 dark:text-indigo-400">Card Title 1</h3>
+      <p class="mt-2 text-gray-600 dark:text-gray-200">Card content with Tailwind shadows and rounded corners.</p>
+      <button class="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition">Action</button>
+    </div>
+    <div class="bg-white dark:bg-gray-700 rounded-2xl shadow-lg p-6 transform hover:scale-105 transition">
+      <img class="rounded-xl mb-4" src="https://picsum.photos/400/300?2" alt="Card Image">
+      <h3 class="font-bold text-lg text-indigo-600 dark:text-indigo-400">Card Title 2</h3>
+      <p class="mt-2 text-gray-600 dark:text-gray-200">Demonstrating Tailwind grids and hover effects.</p>
+      <button class="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition">Action</button>
+    </div>
+    <div class="bg-white dark:bg-gray-700 rounded-2xl shadow-lg p-6 transform hover:scale-105 transition">
+      <img class="rounded-xl mb-4" src="https://picsum.photos/400/300?3" alt="Card Image">
+      <h3 class="font-bold text-lg text-indigo-600 dark:text-indigo-400">Card Title 3</h3>
+      <p class="mt-2 text-gray-600 dark:text-gray-200">Fully responsive Tailwind cards with effects.</p>
+      <button class="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition">Action</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing" class="py-24 bg-white dark:bg-gray-800 text-center">
+  <h2 class="text-3xl md:text-4xl font-bold text-indigo-600 dark:text-indigo-400">Pricing Plans</h2>
+  <p class="mt-2 text-gray-600 dark:text-gray-200">Flexible plans using Tailwind spacing, typography, and colors</p>
+  <div class="mt-12 max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded-3xl shadow-lg">
+      <h3 class="font-bold text-xl text-indigo-600 dark:text-indigo-400">Basic</h3>
+      <p class="text-gray-600 dark:text-gray-200 mt-2">$19/month</p>
+      <ul class="mt-4 text-gray-600 dark:text-gray-200 space-y-1">
+        <li>10 Projects</li>
+        <li>5 Team Members</li>
+        <li>Email Support</li>
+      </ul>
+      <button class="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition">Select</button>
+    </div>
+    <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded-3xl shadow-lg">
+      <h3 class="font-bold text-xl text-indigo-600 dark:text-indigo-400">Pro</h3>
+      <p class="text-gray-600 dark:text-gray-200 mt-2">$49/month</p>
+      <ul class="mt-4 text-gray-600 dark:text-gray-200 space-y-1">
+        <li>50 Projects</li>
+        <li>20 Team Members</li>
+        <li>Priority Support</li>
+      </ul>
+      <button class="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition">Select</button>
+    </div>
+    <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded-3xl shadow-lg">
+      <h3 class="font-bold text-xl text-indigo-600 dark:text-indigo-400">Enterprise</h3>
+      <p class="text-gray-600 dark:text-gray-200 mt-2">$99/month</p>
+      <ul class="mt-4 text-gray-600 dark:text-gray-200 space-y-1">
+        <li>Unlimited Projects</li>
+        <li>Unlimited Team Members</li>
+        <li>24/7 Support</li>
+      </ul>
+      <button class="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition">Select</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="py-16 bg-gray-50 dark:bg-gray-900 text-center">
+  <h2 class="text-3xl font-bold text-indigo-600 dark:text-indigo-400">Contact Us</h2>
+  <p class="mt-2 text-gray-600 dark:text-gray-200">Reach out with questions or feedback</p>
+  <form class="mt-6 max-w-md mx-auto space-y-4">
+    <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100">
+    <input type="email" placeholder="Email" class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100">
+    <textarea placeholder="Message" class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"></textarea>
+    <button class="px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition">Send Message</button>
+  </form>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-900 dark:bg-gray-800 text-white py-4 text-center">
+  <p class="text-sm">&copy; 2026 Tailwind Ultimate Demo</p>
+</footer>
+
+<!-- Mobile Menu Script -->
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+</script>
+</body>
+</html>
+
+
+
+
